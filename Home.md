@@ -1,4 +1,4 @@
-**PASSAREX## **
+PASSAREX##
 
 Arquivo de documentação e registros
 
