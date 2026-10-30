@@ -3,8 +3,14 @@ PASSAREX — Enciclopédia de Registros
 Sobre
 
 Passarex é a denominação atribuída a uma entidade descrita em diferentes relatos e registros de ocorrência. Sua aparência é frequentemente associada a uma estrutura semelhante à de uma ave, acompanhada por uma cabeça de características humanas.
+![alt](url)
+<img width="1536" height="1390" alt="108014" src="https://github.com/user-attachments/assets/47b0cf87-2f64-4d42-88ef-c04ebb88c8c2" />
+
 
 Apesar das descrições recorrentes, ainda existem dúvidas quanto à sua origem, natureza e comportamento. Os relatos disponíveis apresentam diferenças, tornando necessária a análise cuidadosa de cada registro.
+![alt](url)
+<img width="1152" height="1536" alt="108016" src="https://github.com/user-attachments/assets/291fc3aa-9563-4ae9-ac18-ec21db060fa2" />
+
 
 Características
 
